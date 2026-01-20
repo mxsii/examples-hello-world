@@ -1,5 +1,5 @@
-import { serveFile } from "jsr:@std/http/file-server";
+import { serve } from "https://deno.land/std@0.192.0/http/server.ts";
 
-Deno.serve((req: Request) => {
-    return serveFile(req, "./index.html");
+serve(() => {
+  return new Response("Deno läuft 🚀");
 });
